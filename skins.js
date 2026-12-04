@@ -12,7 +12,7 @@ window.SKINS = {
   default: { name: "Prishe", era: "present" },
   ulmia: {
     name: "Ulmia", era: "present", aliases: ["alt"],
-    still: "art/ulmia-safehold.jpg",
+    still: "art/ulmia-safehold-v2.jpg",
     clips: [],
     fx: {
       match: /ulmia-safehold/i,
